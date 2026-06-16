@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microproyecto: Ideación Suicida en Medicina</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos amigables -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <span class="institution">Universidad Católica Luis Amigó</span>
+            <h1>La ideación del suicidio dentro de la carrera de medicina debido a la carga académica</h1>
+            <p class="subtitle">Generalidades metodológicas desde la investigación cualitativa</p>
+            
+            <div class="authors">
+                <strong>Investigadores:</strong> 
+                Felipe Aguirre V., Juan José Coronado, Kelly Melissa Jaramillo, Santiago Zuluaga P.
+                <br>
+                <strong>Asesora:</strong> Jenny Marcela Acevedo Valencia | <span>AFI - 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <!-- Menú de Navegación Lateral / Pestañas -->
+        <nav class="tab-menu">
+            <button class="tab-btn active" onclick="openTab(event, 'problema')">
+                <i class="fas fa-exclamation-circle"></i> 1. El Problema
+            </button>
+            <button class="tab-btn" onclick="openTab(event, 'contexto-adicional')">
+                <i class="fas fa-hospital-user"></i> 2. Dinámicas de Aislamiento
+            </button>
+            <button class="tab-btn" onclick="openTab(event, 'antecedentes')">
+                <i class="fas fa-book"></i> 3. Antecedentes
+            </button>
+            <button class="tab-btn" onclick="openTab(event, 'objetivos')">
+                <i class="fas fa-bullseye"></i> 4. Objetivos y Pregunta
+            </button>
+            <button class="tab-btn" onclick="openTab(event, 'metodo')">
+                <i class="fas fa-graduation-cap"></i> 5. Método Hermenéutico
+            </button>
+            <button class="tab-btn" onclick="openTab(event, 'tecnicas')">
+                <i class="fas fa-comments"></i> 6. Técnicas de Recolección
+            </button>
+            <button class="tab-btn" onclick="openTab(event, 'analisis')">
+                <i class="fas fa-chart-pie"></i> 7. Análisis y Teorización
+            </button>
+        </nav>
+
+        <!-- Contenidos Dinámicos -->
+        <section class="tab-content-container">
+            
+            <!-- PESTAÑA 1: PLANTEAMIENTO -->
+            <div id="problema" class="tab-content active">
+                <h2>1. Identificación inicial del tema o problema de interés</h2>
+                <hr>
+                
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=1000" alt="Pasillo de hospital solitario">
+                    <p class="image-caption">La cultura hospitalaria actual expone a los profesionales a un desgaste emocional invisible y normalizado en la cotidianidad.</p>
+                </div>
+
+                <p>Dentro del proceso de formación del médico contemporáneo, las largas jornadas hospitalarias (que a veces superan las 24 horas) y la normalización del sacrificio personal como un requisito para la excelencia, han provocado crisis severas de la salud mental, cuyo extremo más alarmante es el suicidio. Si bien las instituciones de salud suelen reducir este fenómeno a estadísticas de burnout (síndrome de desgaste profesional), tasas de deserción o variables de estrés clínico medibles mediante cifras, existe un evidente vacío de conocimiento respecto a las dimensiones más subjetivas, el silencio institucional y los procesos de aislamiento que experimentan los médicos antes de llegar al colapso.</p>
+                
+                <blockquote>
+                    "Esta investigación busca abordar cómo los profesionales de la salud y médicos en formación viven y le dan significado a la presión de los regímenes hospitalarios, a la pérdida de autonomía y a la deshumanización dentro de los entornos de práctica cotidiana."
+                </blockquote>
+
+                <p>Al centrarse en la configuración de las mecánicas de aislamiento que emergen de la sobrecarga laboral y el maltrato por parte de los que están en puestos superiores, el estudio busca responder cómo estas vivencias de sufrimiento y desesperanza se forman dentro de individuos sometidos a una cultura del rendimiento que paradójicamente descuida la vida de quienes la cuidan.</p>
+                
+                <div class="highlight-box">
+                    <strong>Justificación Cualitativa:</strong> El núcleo del problema no reside en la cantidad de suicidios, sino en la naturaleza del sufrimiento que los precede y en cómo el gremio hospitalario lo invisibiliza. Esta aproximación cualitativa permite contextualizar el problema e interpretar discursos institucionales que naturalizan la autoexplotación, aportando una perspectiva humana insustituible.
+                </div>
+            </div>
+
+            <!-- PESTAÑA NEW: INFORMACIÓN ADICIONAL -->
+            <div id="contexto-adicional" class="tab-content">
+                <h2>2. Contexto Ampliado: El Internado y las Mecánicas de Aislamiento</h2>
+                <hr>
+                
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1000" alt="Estudiante de medicina exhausto">
+                </div>
+
+                <h3>El Espacio Crítico: Internado y Residencia</h3>
+                <p>La transición de la teoría médica a la práctica clínica (el internado rotatorio y la residencia) constituye el período de mayor vulnerabilidad psicopatológica. En estos espacios propios de las clínicas y hospitales, confluyen la fatiga crónica extrema por deprivación del sueño y la asunción de responsabilidades legales y asistenciales directas sobre la vida de los pacientes sin un soporte pedagógico o emocional adecuado.</p>
+
+                <div class="additional-info-grid">
+                    <div class="info-card">
+                        <h5><i class="fas fa-network-wired"></i> Jerarquías Opuestas y Castigo Informal</h5>
+                        <p>La estructura hospitalaria heredada del modelo castrense promueve relaciones asimétricas severas. La vulnerabilidad emocional o el agotamiento no se leen como alertas fisiológicas, sino como debilidad de carácter o falta de vocación, castigándose informalmente a través de la asignación de turnos dobles de castigo, humillaciones en rondas clínicas y exclusión del aprendizaje práctico.</p>
+                    </div>
+                    <div class="info-card">
+                        <h5><i class="fas fa-users-slash"></i> Ruptura del Tejido Social</h5>
+                        <p>Las jornadas de más de 80 horas semanales bloquean la participación en actividades familiares, sentimentales o recreativas. El estudiante se recluye progresivamente en comunidades exclusivamente médicas donde el único discurso disponible es la validación del sufrimiento, fracturando las redes externas de contención psíquica y naturalizando un marco analítico donde el colapso parece la única salida lógica.</p>
+                    </div>
+                </div>
+
+                <h3>El Estigma de la Vulnerabilidad</h3>
+                <p>Existe una paradoja institucional: los profesionales dedicados a la preservación de la vida se encuentran inmersos en una cultura corporativa que sanciona el autocuidado. Pedir ayuda psicológica o psiquiátrica suele implicar un costo reputacional masivo dentro del gremio, alimentando el silencio y el enmascaramiento de ideaciones suicidas bajo la apariencia del rendimiento óptimo.</p>
+            </div>
+
+            <!-- PESTAÑA 3: ANTECEDENTES -->
+            <div id="antecedentes" class="tab-content">
+                <h2>3. Antecedentes de la Investigación</h2>
+                <hr>
+                
+                <div class="grid-antecedentes">
+                    <div class="card">
+                        <h3>México (2020)</h3>
+                        <p class="source-title">Depresión, ansiedad y conducta suicida en la formación médica</p>
+                        <ul>
+                            <li>Los estudiantes de medicina tienen el doble de probabilidad de presentar conducta suicida (39.6% vs 22.5%).</li>
+                            <li>La conducta suicida se triplica específicamente en el último grado de la carrera.</li>
+                            <li>Ejes temáticos clave: cargas académicas, convivencia con el sufrimiento y la estructura jerárquica rígida.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>Ecuador (2023)</h3>
+                        <p class="source-title">Evaluación de riesgo suicida en estudiantes universitarios</p>
+                        <ul>
+                            <li>Muestra un 18.67% de riesgo alto y un 14.67% de riesgo medio en medicina.</li>
+                            <li>Mayor correlación positiva en variables asociadas a la falta de apoyo social (66.67%) y ausencia de pareja (60%).</li>
+                            <li>Aporta una base de urgencia ética concentrada en alumnos de 6° a 10° semestre.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>México (2025)</h3>
+                        <p class="source-title">Ideación suicida y variables asociadas: correspondencias múltiples</p>
+                        <ul>
+                            <li>Organiza a los estudiantes en 4 perfiles específicos (desde estables hasta alto burnout y consumo de sustancias).</li>
+                            <li>Asocia el riesgo directamente con la discriminación proveniente de los superiores y altas exigencias.</li>
+                            <li>Evidencia una alta vulnerabilidad predictiva en mujeres y en los estudiantes más jóvenes.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>Venezuela (2020)</h3>
+                        <p class="source-title">Factores actitudinales sobre creencias del comportamiento suicida</p>
+                        <ul>
+                            <li>Evalúa mediante el cuestionario CCCS-18 las dimensiones morales y de legitimación.</li>
+                            <li>Medicina tiene una alta tendencia hacia la legitimación del suicidio como acto racionalmente aceptable (12,1).</li>
+                            <li>Rompe la literatura tradicional al demostrar que los semestres superiores muestran actitudes más favorables al suicidio.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PESTAÑA 4: OBJETIVOS Y PREGUNTA -->
+            <div id="objetivos" class="tab-content">
+                <h2>Formulación del Proyecto</h2>
+                <hr>
+                
+                <div class="question-box">
+                    <h3><i class="fas fa-question-circle"></i> Pregunta de Investigación</h3>
+                    <p>¿Cuáles son los significados que las y los estudiantes de último semestre del programa de Medicina atribuyen a la ideación suicida en el contexto de su experiencia académica y personal?</p>
+                </div>
+
+                <div class="objectives-container">
+                    <div class="obj-main">
+                        <h3><i class="fas fa-flag"></i> Objetivo General</h3>
+                        <p>Comprender los significados que los estudiantes de último semestre de Medicina atribuyen a la ideación suicida en relación con las exigencias académicas y las experiencias personales vividas durante su proceso formativo.</p>
+                    </div>
+
+                    <div class="obj-specifics">
+                        <h3><i class="fas fa-tasks"></i> Objetivos Específicos</h3>
+                        <ul>
+                            <li>Identificar las experiencias académicas que los estudiantes relacionan con la aparición de pensamientos asociados a la ideación suicida.</li>
+                            <li>Describir las emociones, tensiones y dificultades personales presentes en las narrativas de los participantes.</li>
+                            <li>Interpretar la influencia del contexto universitario en la construcción de significados sobre la ideación suicida.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PESTAÑA 5: METODO -->
+            <div id="metodo" class="tab-content">
+                <h2>5. Método: Hermenéutica Cualitativa</h2>
+                <hr>
+                <p>Se propone la <strong>hermenéutica</strong> porque el interés central no es medir la frecuencia de la ideación suicida, sino comprender e interpretar los significados que las y los estudiantes construyen a partir de su experiencia académica y personal. Toda experiencia humana está mediada por el lenguaje, la historia y el contexto.</p>
+                
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <h4>Delimitación del campo</h4>
+                        <p>Definir el programa, la universidad y el semestre de los participantes.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <h4>Selección</h4>
+                        <p>Elegir estudiantes de último semestre que acepten compartir sus vivencias.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <h4>Recolección</h4>
+                        <p>Realizar entrevistas cualitativas o grupos focales para recoger relatos.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">4</span>
+                        <h4>Interpretación</h4>
+                        <p>Identificar significados, tensiones, emociones y recurrencias.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">5</span>
+                        <h4>Contraste Teórico</h4>
+                        <p>Relacionar los hallazgos con los autores y antecedentes.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">6</span>
+                        <h4>Síntesis Comprensiva</h4>
+                        <p>Construir una interpretación final del fenómeno en el contexto.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PESTAÑA 6: TECNICAS -->
+            <div id="tecnicas" class="tab-content">
+                <h2>6. Técnicas de Recolección de Información</h2>
+                <hr>
+                
+                <div class="tech-section">
+                    <div class="tech-box">
+                        <h3><i class="fas fa-user-friends"></i> Entrevista Semiestructurada</h3>
+                        <p>Permite recopilar información profunda y flexible adaptándose a las respuestas de cada participante. Facilita identificar la presión académica, el estrés, el agotamiento emocional y la falta de apoyo.</p>
+                        <details>
+                            <summary>Ver pasos metodológicos de la entrevista</summary>
+                            <ol>
+                                <li>Definir el propósito y aspectos a indagar.</li>
+                                <li>Elaborar guía de preguntas abiertas, claras y respetuosas.</li>
+                                <li>Seleccionar participantes según criterios.</li>
+                                <li>Solicitar el consentimiento informado.</li>
+                                <li>Realizar la entrevista en un espacio tranquilo, privado y seguro.</li>
+                                <li>Registrar mediante grabación o notas.</li>
+                                <li>Transcribir y organizar la información.</li>
+                                <li>Revisar para identificar temas recurrentes.</li>
+                            </ol>
+                        </details>
+                    </div>
+
+                    <div class="tech-box">
+                        <h3><i class="fas fa-users"></i> Grupo Focal</h3>
+                        <p>Permite reunir a varios estudiantes para conversar y capturar las ideas y significados que se construyen de manera colectiva durante la interacción. Ayuda a identificar factores comunes del desgaste y contrastar puntos de vista.</p>
+                        <details>
+                            <summary>Ver pasos metodológicos del grupo focal</summary>
+                            <ol>
+                                <li>Definir el tema central de conversación.</li>
+                                <li>Seleccionar un grupo pequeño con características similares.</li>
+                                <li>Elaborar guía de preguntas abiertas.</li>
+                                <li>Explicar el propósito y solicitar consentimiento.</li>
+                                <li>Organizar la sesión en un espacio cómodo y confidencial.</li>
+                                <li>Designar una persona que modere y mantenga el orden.</li>
+                                <li>Registrar con notas o grabación autorizada.</li>
+                                <li>Revisar e identificar categorías relevantes.</li>
+                            </ol>
+                        </details>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PESTAÑA 7: ANALISIS Y REFERENCIAS -->
+            <div id="analisis" class="tab-content">
+                <h2>7. Proceso de Análisis e Interpretación</h2>
+                <hr>
+                
+                <div class="analysis-steps">
+                    <div class="analysis-card">
+                        <h4>Categorización</h4>
+                        <p>Sumergirse en las transcripciones de los médicos internos o residentes e identificar conceptos clave de sus dimensiones subjetivas.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Estructuración</h4>
+                        <p>Conectar los conceptos mediante diagramas o mapas conceptuales para comprender la relación entre sobrecarga laboral, maltrato superior, aislamiento y colapso mental.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Contrastación</h4>
+                        <p>Discutir los hallazgos con las teorías tradicionales del burnout y la autoexplotación para ver cómo la realidad hospitalaria local modifica las teorías previas.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Teorización</h4>
+                        <p>Construir un modelo interpretativo propio y acuñar un concepto que sintetice por qué el gremio médico invisibiliza su propio dolor.</p>
+                    </div>
+                </div>
+
+                <h2 style="margin-top: 40px;">Referencias Bibliográficas</h2>
+                <hr>
+                <ul class="references-list">
+                    <li>Granados Cosme, J. (2020). Depresión, ansiedad y conducta suicida en la formación médica en una universidad en México. <em>Investigación En Educación Médica</em>, 9(35), 65-74.</li>
+                    <li>Rosero-Ordóñez, S. F., Reinoso-Guadalupe, D. R., & Flores-Brito, P. R. (2023). Evaluación de riesgo suicida en estudiantes universitarios. <em>Revista Arbitrada Interdisciplinaria de Ciencias de la Salud. Salud y Vida</em>, 7(13), 15-27.</li>
+                    <li>Figuerola-Escoto, R. P., Gómez-Cotero, A. G., García-Martínez, M. A., & López-Rosas, S. (2025). Ideación suicida y variables asociadas en estudiantes universitarios de Medicina: un análisis de correspondencias múltiples. <em>Educación Médica</em>, 26(6), 101105.</li>
+                    <li>González–Aristizabal, D. S., et al. (2020). Factores actitudinales sobre creencias del comportamiento suicida en estudiantes de psicología y medicina. <em>Archivos venezolanos de farmacología y terapéutica</em>, 39(3).</li>
+                </ul>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Universidad Católica Luis Amigó. Curso de Formación en Investigación (AFI).</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
